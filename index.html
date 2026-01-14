@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Task Manager</title>
+    <link href="./style.css" rel="stylesheet" />
+</head>
+
+<body>
+    <header>
+        <h1>Simple Task Manager</h1>
+        <p>Add and manage your daily tasks</p>
+    </header>
+
+    <div class="stats">
+        <div class="stat-box">
+            <div class="stat-number" id="total-count">0</div>
+            <div class="stat-label">Total Tasks</div>
+        </div>
+        <div class="stat-box">
+            <div class="stat-number" id="completed-count">0</div>
+            <div class="stat-label">Completed</div>
+        </div>
+    </div>
+
+    <div class="input-section">
+        <div class="input-row">
+            <input type="text" id="task-input" placeholder="Enter a new task...">
+            <button id="add-btn" disabled>Add Task</button>
+        </div>
+    </div>
+
+    <div class="task-list-container">
+        <ul id="task-list">
+        </ul>
+        <div id="empty-state" class="empty-state">
+            No tasks yet. Add your first task above.
+        </div>
+    </div>
+
+    <script src="./script.js"></script>
+</body>
+
+</html>
